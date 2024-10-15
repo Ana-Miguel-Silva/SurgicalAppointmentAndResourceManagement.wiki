@@ -14,7 +14,41 @@
 ***
 
 
-## _Meeting 2_ - ../10/2024 - 16:00 - Discord call
+## _Meeting 2_ - 16/10/2024 - 16:00 - Discord call
+
+### New Decisions Taken
+* None
+
+### Status Report
+| Member | What have I done? | What has stopped me? | What will I do next? |
+| -------- | ------- | ------- | ------- |
+| Tiago|  | | |
+| Ana |  | | |
+| Luis |  |  |  |
+| Diogo |  |  | |
+
+***
+
+
+
+
+## _Meeting 3_ - ../10/2024 - 16:00 - Discord call
+
+### New Decisions Taken
+* None
+
+### Status Report
+| Member | What have I done? | What has stopped me? | What will I do next? |
+| -------- | ------- | ------- | ------- |
+| Tiago|  | | |
+| Ana |  | | |
+| Luis |  |  |  |
+| Diogo |  |  | |
+
+***
+
+
+## _Meeting 4_ - ../10/2024 - 16:00 - Discord call
 
 ### New Decisions Taken
 * None
