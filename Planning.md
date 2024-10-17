@@ -23,7 +23,7 @@
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
 | Tiago| Update to the classes of my USs and established a connection with tha database| Nothing for now | Continue to develop my USs|
-| Ana |  | | |
+| Ana | Update the domain model and helping in the SSD default diagrams. Update SSDs for my US. Established a connection with tha database. Searching for JWT info.  | Somes erros regarding Value objecs and controllers/database.| Fix the erros, continue updating the SSDs and glossary. |
 | Luis |  |  |  |
 | Diogo |  |  | |
 
