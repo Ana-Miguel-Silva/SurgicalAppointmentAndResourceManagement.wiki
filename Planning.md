@@ -22,7 +22,7 @@
 ### Status Report
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
-| Tiago|  | | |
+| Tiago| Update to the classes of my USs and established a connection with tha database| Nothing for now | Continue to develop my USs|
 | Ana |  | | |
 | Luis |  |  |  |
 | Diogo |  |  | |
