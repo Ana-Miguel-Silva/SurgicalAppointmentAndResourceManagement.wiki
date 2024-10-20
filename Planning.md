@@ -25,7 +25,7 @@
 | Tiago| Update to the classes of my USs and established a connection with tha database| Nothing for now | Continue to develop my USs|
 | Ana | Update the domain model and helping in the SSD default diagrams. Update SSDs for my US. Established a connection with tha database. Searching for JWT info.  | Somes erros regarding Value objecs and controllers/database.| Fix the erros, continue updating the SSDs and glossary. |
 | Luis | Develop base SSD diagrams for "Create", "Update" and "List" USs | Doubts and Lack of Examples for L2 SSD. | Develop US 5.1.12 |
-| Diogo |  |  | |
+| Diogo | Beginning of the creation of the patient's classes and the beginning of the designated US's documentation |  Bug correction and understanding of the formulation and attributes of the classes | Implement the theory built and document |
 
 ***
 
