@@ -30,7 +30,7 @@
 ***
 
 
-## _Meeting 3_ - 23/10/2024 - 15:00 - Discord call
+## _Meeting 3_ - 23/10/2024 - 20:00 - Discord call
 
 ### New Decisions Taken
 * None
@@ -41,7 +41,7 @@
 | Tiago|  | | |
 | Ana |  | | |
 | Luis |  |  |  |
-| Diogo |  |  | |
+| Diogo | Performing the possibility of editing Type Operations and Creation of Type 1, 2 and 3 SD's for US 5.1.8 and 5.1.9 | Errors of connection and understanding of problems about the editing with the PUT Method in Postman | Continuation of the realization of the documentation and the performance of the Admin and the Patient |
 
 ***
 
