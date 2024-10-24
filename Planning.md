@@ -40,7 +40,7 @@
 | -------- | ------- | ------- | ------- |
 | Tiago| Updates to documentation and entering conclusion of my USs | Nothing| Start testing my USs |
 | Ana | Update documentation, implementation of JWP, users registation and login (5.1.1 and 5.1.6). Update Patient implementation and registation (AIM external) (5.1.3)  |  Errors of connection with the database.  | Update documentation and finishing 5.1.3, 5.1.4, 5.1.23.|
-| Luis |  |  |  |
+| Luis | Update the Staff Entity. Develop the new Staff creation code. | Difficulties with the database and the IDs | Finish updating the Staff Entity and Creation code. Finish US 5.1.13, .14 & .15 |
 | Diogo | Performing the possibility of editing Type Operations and Creation of Type 1, 2 and 3 SD's for US 5.1.8 and 5.1.9 | Errors of connection and understanding of problems about the editing with the PUT Method in Postman | Continuation of the realization of the documentation and the performance of the Admin and the Patient |
 
 ***
