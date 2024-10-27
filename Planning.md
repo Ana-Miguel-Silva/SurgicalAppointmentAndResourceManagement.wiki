@@ -57,7 +57,7 @@
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
 | Tiago|  | | |
-| Ana |  | | |
+| Ana | Finish implementation of all my US (1,3,4,5,6,23). | Error in google sign in.  | Update documentation and unitary tests. |
 | Luis |  |  |  |
 | Diogo |  |  | |
 
@@ -75,7 +75,7 @@
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
 | Tiago|  | | |
-| Ana |  | | |
+| Ana | Update documentation, making postman tests and unitary tests. Fixing login with google error and small bugs. | Some issues trying to find the bugs. | Prepare for evaluation of sprint 1 and start working for sprint 2. |
 | Luis |  |  |  |
 | Diogo |  |  | |
 
