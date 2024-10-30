@@ -81,3 +81,34 @@
 
 ***
 
+
+***
+
+
+## _Sprint Retrospective_ - 30/10/2024
+
+### What went good?
+
+
+### What went wrong?
+
+
+### How to improve?
+
+
+
+## _Meeting 6_ - /10/2024 - 16:30 - Discord call
+
+### New Decisions Taken
+* None
+
+### Status Report
+| Member | What have I done? | What has stopped me? | What will I do next? |
+| -------- | ------- | ------- | ------- |
+| Tiago|  | | |
+| Ana | |  |  |
+| Luis |  |  |  |
+| Diogo |  |  | |
+
+***
+
