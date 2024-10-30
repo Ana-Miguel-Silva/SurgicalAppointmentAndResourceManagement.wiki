@@ -77,8 +77,7 @@
 | Tiago|  | | |
 | Ana | Update documentation, making postman tests and unitary tests. Fixing login with google error and small bugs. | Some issues trying to find the bugs. | Prepare for evaluation of sprint 1 and start working for sprint 2. |
 | Luis |  |  |  |
-| Diogo | Implementation and completion of tests and documentation | Problems in implementing tests in C# and how to validate them
- | Preparing for the next sprint |
+| Diogo | Implementation and completion of tests and documentation | Problems in implementing tests in C# and how to validate them | Preparing for the next sprint |
 
 ***
 
