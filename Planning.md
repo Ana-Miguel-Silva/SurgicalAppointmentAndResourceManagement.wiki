@@ -105,7 +105,7 @@
 
 
 ***
-## _Meeting 6_ - /10/2024 - 16:30 - Discord call
+## _Meeting 6_ - 12/11/2024 - 16:30 - Discord call
 
 ### New Decisions Taken
 * None
@@ -114,9 +114,26 @@
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
 | Tiago|  | | |
-| Ana | |  |  |
+| Ana | Implementing login UI, documentation for mu US, begining patient UI us. Logic, fisical and implementation view. | None. | Iluminating hospital floor, continuing implementation of my UI us. |
 | Luis |  |  |  |
 | Diogo |  |  | |
 
 ***
+
+***
+## _Meeting 7_ - 20/11/2024 - 16:30 - Discord call
+
+### New Decisions Taken
+* None
+
+### Status Report
+| Member | What have I done? | What has stopped me? | What will I do next? |
+| -------- | ------- | ------- | ------- |
+| Tiago|  | | |
+| Ana | Finishing listing operation types US and asist us 1. Jasmine and cypress tests for login and patient component. | Implementation US1 asist. | Finishing my us, and reviewing documentation. |
+| Luis |  |  |  |
+| Diogo |  |  | |
+
+***
+
 
