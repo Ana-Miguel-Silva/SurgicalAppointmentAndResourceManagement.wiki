@@ -116,7 +116,8 @@
 | Tiago|  | | |
 | Ana | Implementing login UI, documentation for mu US, begining patient UI us. Logic, fisical and implementation view. | None. | Iluminating hospital floor, continuing implementation of my UI us. |
 | Luis |  |  |  |
-| Diogo |  |  | |
+| Diogo | End of the ASIST US's and update of the documentation.  | ISEP servers and the realization of the ASIST
+ | Finish the ASIST's US's, start the completion of all other missing USs |
 
 ***
 
@@ -132,7 +133,7 @@
 | Tiago|  | | |
 | Ana | Finishing listing operation types US and asist us 1. Jasmine and cypress tests for login and patient component. | Implementation US1 asist. | Finishing my us, and reviewing documentation. |
 | Luis |  |  |  |
-| Diogo |  |  | |
+| Diogo | Operation Type editing, finishing the ASIST US's and your documentation in the report, improvement in documentation, error correction and guidance on the passage to the DEI VM | Development errors and problems with network and understanding | Improve and finalize documentation, testing and review |
 
 ***
 
