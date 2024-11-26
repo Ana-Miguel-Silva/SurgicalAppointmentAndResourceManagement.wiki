@@ -113,7 +113,7 @@
 ### Status Report
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
-| Tiago|  | | |
+| Tiago| Implementing UI for my USs | Nothing | Start Planning module USs |
 | Ana | Implementing login UI, documentation for mu US, begining patient UI us. Logic, fisical and implementation view. | None. | Iluminating hospital floor, continuing implementation of my UI us. |
 | Luis | Develop 3D Map Module Base | -- | Implement UI for Staff-related Admin USs |
 | Diogo | End of the ASIST US's and update of the documentation.  | ISEP servers and the realization of the ASIST | Finish the ASIST's US's, start the completion of all other missing USs |
@@ -129,7 +129,7 @@
 ### Status Report
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
-| Tiago|  | | |
+| Tiago| Finish planning module Uss and report regarding this topic | Nothing | Finish the integration of the planning module with th project |
 | Ana | Finishing listing operation types US and asist us 1. Jasmine and cypress tests for login and patient component. | Implementation US1 asist. | Finishing my us, and reviewing documentation. |
 | Luis | Implement UI for Staff-related Admin USs. Update Backend API to support editing Availability Slots. | -- | Develop Heuristics .pl files |
 | Diogo | Operation Type editing, finishing the ASIST US's and your documentation in the report, improvement in documentation, error correction and guidance on the passage to the DEI VM | Development errors and problems with network and understanding | Improve and finalize documentation, testing and review |
@@ -145,7 +145,7 @@
 - Implemented jasmine and cypress tests. 
 
 ### What went wrong?
-- Stress at towards the end of the sprint.
+- Stress towards the end of the sprint.
 - Incompleted integration of project (SGRAI) and ALGAV.
 - Errors in the issue of entering the VM.
 - Errors in relation to the constitution of tests and dependency conflicts (with SGRAI).
