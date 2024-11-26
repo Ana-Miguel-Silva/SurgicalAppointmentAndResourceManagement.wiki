@@ -116,8 +116,7 @@
 | Tiago|  | | |
 | Ana | Implementing login UI, documentation for mu US, begining patient UI us. Logic, fisical and implementation view. | None. | Iluminating hospital floor, continuing implementation of my UI us. |
 | Luis |  |  |  |
-| Diogo | End of the ASIST US's and update of the documentation.  | ISEP servers and the realization of the ASIST
- | Finish the ASIST's US's, start the completion of all other missing USs |
+| Diogo | End of the ASIST US's and update of the documentation.  | ISEP servers and the realization of the ASIST | Finish the ASIST's US's, start the completion of all other missing USs |
 
 ***
 
