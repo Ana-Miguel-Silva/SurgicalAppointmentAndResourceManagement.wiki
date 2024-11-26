@@ -58,7 +58,7 @@
 | -------- | ------- | ------- | ------- |
 | Tiago| Finish implementation of my USs | None | Update Documentation and tests |
 | Ana | Finish implementation of all my US (1,3,4,5,6,23). | Error in google sign in.  | Update documentation and unitary tests. |
-| Luis |  |  |  |
+| Luis | Updating the Staff Entity and Creation code. | -- | Finish US 5.1.13, .14 & .15 |
 | Diogo | Finish assigned Us's | Unexpected errors that required correction | Complete documentation and unit and postman tests |
 
 ***
@@ -76,7 +76,7 @@
 | -------- | ------- | ------- | ------- |
 | Tiago| Finish documentation | None | Finish my unitary tests and postman tests |
 | Ana | Update documentation, making postman tests and unitary tests. Fixing login with google error and small bugs. | Some issues trying to find the bugs. | Prepare for evaluation of sprint 1 and start working for sprint 2. |
-| Luis |  |  |  |
+| Luis | Finish US 5.1.13, .14, .15 & .22, Revise Documentation and tests | -- | Prepare for Sprint 2 |
 | Diogo | Implementation and completion of tests and documentation | Problems in implementing tests in C# and how to validate them | Preparing for the next sprint |
 
 ***
@@ -115,7 +115,7 @@
 | -------- | ------- | ------- | ------- |
 | Tiago|  | | |
 | Ana | Implementing login UI, documentation for mu US, begining patient UI us. Logic, fisical and implementation view. | None. | Iluminating hospital floor, continuing implementation of my UI us. |
-| Luis |  |  |  |
+| Luis | Develop 3D Map Module Base | -- | Implement UI for Staff-related Admin USs |
 | Diogo | End of the ASIST US's and update of the documentation.  | ISEP servers and the realization of the ASIST | Finish the ASIST's US's, start the completion of all other missing USs |
 
 ***
@@ -131,7 +131,7 @@
 | -------- | ------- | ------- | ------- |
 | Tiago|  | | |
 | Ana | Finishing listing operation types US and asist us 1. Jasmine and cypress tests for login and patient component. | Implementation US1 asist. | Finishing my us, and reviewing documentation. |
-| Luis |  |  |  |
+| Luis | Implement UI for Staff-related Admin USs. Update Backend API to support editing Availability Slots. | -- | Develop Heuristics .pl files |
 | Diogo | Operation Type editing, finishing the ASIST US's and your documentation in the report, improvement in documentation, error correction and guidance on the passage to the DEI VM | Development errors and problems with network and understanding | Improve and finalize documentation, testing and review |
 
 ***
