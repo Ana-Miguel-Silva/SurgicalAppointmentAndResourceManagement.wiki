@@ -135,5 +135,28 @@
 | Diogo | Operation Type editing, finishing the ASIST US's and your documentation in the report, improvement in documentation, error correction and guidance on the passage to the DEI VM | Development errors and problems with network and understanding | Improve and finalize documentation, testing and review |
 
 ***
+***
+
+
+## _Sprint Retrospective_ - 26/11/2024
+
+### What went good?
+- All the US were successfully implemented as well as meetings to make us aware of everyone's work.
+- Implemented jasmine and cypress tests. 
+
+### What went wrong?
+- Stress at towards the end of the sprint.
+- Incompleted integration of project (SGRAI) and ALGAV.
+- Errors in the issue of entering the VM.
+- Errors in relation to the constitution of tests and dependency conflicts (with SGRAI).
+
+
+### How to improve?
+- Starting work early.
+
+
+
+***
+
 
 
