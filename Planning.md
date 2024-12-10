@@ -159,4 +159,33 @@
 ***
 
 
+***
+## _Meeting 8_ - 13/12/2024 - 16:30 - Discord call
+
+### New Decisions Taken
+* None
+
+### Status Report
+| Member | What have I done? | What has stopped me? | What will I do next? |
+| -------- | ------- | ------- | ------- |
+| Tiago|  |  | |
+| Ana |  |  |  |
+| Luis |  | |  |
+| Diogo |  |  |  |
+
+
+***
+## _Meeting 9_ - .../12/2024 - 16:30 - Discord call
+
+### New Decisions Taken
+* None
+
+### Status Report
+| Member | What have I done? | What has stopped me? | What will I do next? |
+| -------- | ------- | ------- | ------- |
+| Tiago|  |  | |
+| Ana |  |  |  |
+| Luis |  | |  |
+| Diogo |  |  |  |
+
 
