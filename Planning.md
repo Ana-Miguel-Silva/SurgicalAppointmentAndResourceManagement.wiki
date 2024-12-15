@@ -168,7 +168,7 @@
 ### Status Report
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
-| Tiago|  |  |  |
+| Tiago| Atualização do planning module e ligação deste com o backend, assim como criação de specializations e appointments | Nada | Acabar tudo o que foi referido anteriormente |
 | Ana | Ligação com mongoBD e criação do novo BackEnd com as classes de Allergies, MedicalConditions, MedicalRecord. Design e implementação da criação e update do medical record in the BeackEnd (US 7.2.6, 7.2.7, 7.2.14). Começar o estado da art da robotica (US 7.3.3) | None | Implementation on FrontEnd (US 7.2.6, 7.2.7, 7.2.14) and continuing developing state of art. Start developing privacy policy US 7.6.3 |
 | Luis |  | |  |
 | Diogo |  |  |  |
