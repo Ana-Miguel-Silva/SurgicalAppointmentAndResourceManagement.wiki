@@ -171,7 +171,7 @@
 | Tiago| Atualização do planning module e ligação deste com o backend, assim como criação de specializations e appointments | Nada | Acabar tudo o que foi referido anteriormente |
 | Ana | Ligação com mongoBD e criação do novo BackEnd com as classes de Allergies, MedicalConditions, MedicalRecord. Design e implementação da criação e update do medical record in the BeackEnd (US 7.2.6, 7.2.7, 7.2.14). Começar o estado da art da robotica (US 7.3.3) | None | Implementation on FrontEnd (US 7.2.6, 7.2.7, 7.2.14) and continuing developing state of art. Start developing privacy policy US 7.6.3 |
 | Luis |  | |  |
-| Diogo |  |  |  |
+| Diogo | Implementation of the mongoDB and running the backend in a Azure VM, organization of the US's and Update with the new ones talked in the forum and learning about the bulletproof system | Trying to run the bullet proof and getting errors and problems in the connection of the project with the Backend VM |  Starting improving the frontend and creation of the methods on the backend, realization of ASIST's US and creation more VM's for the frontend and bulletproof backend |
 
 
 ***
