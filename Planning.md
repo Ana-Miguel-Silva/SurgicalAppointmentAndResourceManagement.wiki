@@ -175,7 +175,7 @@
 
 
 ***
-## _Meeting 9_ - .../12/2024 - 16:30 - Discord call
+## _Meeting 9_ - 28/12/2024 - 13:30 - Discord call
 
 ### New Decisions Taken
 * None
@@ -187,5 +187,20 @@
 | Ana |  |  |  |
 | Luis |  | |  |
 | Diogo |  |  |  |
+
+***
+## _Meeting 9_ - 2/01/2025 - 16:30 - Discord call
+
+### New Decisions Taken
+* None
+
+### Status Report
+| Member | What have I done? | What has stopped me? | What will I do next? |
+| -------- | ------- | ------- | ------- |
+| Tiago|  |  | |
+| Ana |  |  |  |
+| Luis |  | |  |
+| Diogo |  |  |  |
+
 
 
