@@ -184,7 +184,7 @@
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
 | Tiago| Finish USs related to back and frontEnd | Nothing | Create Bdd backups |
-| Ana | Finish state of art (7.3.3). Implementation and tests create, update, list medical records (7.2.6, 7.2.18, 7.2.19, 7.2.222 and 7.2.23). Update policy privacy and implementation (7.6.3)  |  Nothing. | Implementation and tests for searching entries in medical record (7.2.7) and download medical record (7.6.1). |
+| Ana | Finish state of art (7.3.3). Implementation and tests (unitary, jasmine and cypress) create, update, list medical records (7.2.6, 7.2.18, 7.2.19, 7.2.222 and 7.2.23). Update policy privacy and implementation (7.6.3)  |  Nothing. | Implementation and tests (cypress and jasmine) for searching entries in medical record (7.2.7) and download medical record (7.6.1). |
 | Luis |  | |  |
 | Diogo |  |  |  |
 
