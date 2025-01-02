@@ -189,7 +189,7 @@
 | Diogo |  |  |  |
 
 ***
-## _Meeting 9_ - 2/01/2025 - 16:30 - Discord call
+## _Meeting 9_ - 2/01/2025 - 15:10 - Discord call
 
 ### New Decisions Taken
 * None
@@ -198,7 +198,7 @@
 | Member | What have I done? | What has stopped me? | What will I do next? |
 | -------- | ------- | ------- | ------- |
 | Tiago|  |  | |
-| Ana |  |  |  |
+| Ana | Update all documentation. Tests domain, controllers and services for medical Record. Implementation download medical record as patient. Report and imolement 7.4.11 and 7.4.1. | Some issues with 7.4.11 (shared folder). | Implement and report 7.4.9 and 7.5.4 (sgrai camera movement), update presentation 7.1.2.  |
 | Luis |  | |  |
 | Diogo |  |  |  |
 
