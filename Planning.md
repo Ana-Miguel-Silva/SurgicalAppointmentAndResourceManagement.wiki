@@ -186,7 +186,7 @@
 | Tiago| Finish USs related to back and frontEnd | Nothing | Create Bdd backups |
 | Ana | Finish state of art (7.3.3). Implementation and tests (unitary, jasmine and cypress) create, update, list medical records (7.2.6, 7.2.18, 7.2.19, 7.2.222 and 7.2.23). Update policy privacy and implementation (7.6.3)  |  Nothing. | Implementation and tests (cypress and jasmine) for searching entries in medical record (7.2.7) and download medical record (7.6.1). |
 | Luis | Fix Raycasting issues; Develop the API sections and UI sections related to Creating and Listing Medical Conditions; Fix issues in Staff Creation/Edition; Add the Filter functionality to Medical Condtions in Patient Medical Record; | Issues with ThreeJS and the rest of the UI | Fix said issues and develop other USs |
-| Diogo |  |  |  |
+| Diogo | Deal with VM's and perform the new ARQSI US's | Nothing | Do asist and study for a report |
 
 ***
 ## _Meeting 9_ - 2/01/2025 - 15:10 - Discord call
@@ -200,7 +200,8 @@
 | Tiago|  |  | |
 | Ana | Update all documentation. Tests domain, controllers and services for medical Record. Implementation download medical record as patient. Report and imolement 7.4.11 and 7.4.1. | Some issues with 7.4.11 (shared folder). | Implement and report 7.4.9 and 7.5.4 (sgrai camera movement), update presentation 7.1.2.  |
 | Luis |  | |  |
-| Diogo |  |  |  |
+| Diogo | I finish Asist and end other things about the project | Problems with mongodb | SGRAI, Tests and Documentation
+ |
 
 
 ***
