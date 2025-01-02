@@ -203,4 +203,19 @@
 | Diogo |  |  |  |
 
 
+***
+
+
+## _Sprint Retrospective_ - 5/01/2025
+
+### What went good?
+- All the US were successfully implemented as well as meetings to make us aware of everyone's work.
+
+### What went wrong?
+
+
+### How to improve?
+
+
+***
 
