@@ -204,19 +204,21 @@
  |
 
 
-***
-
-
 ## _Sprint Retrospective_ - 5/01/2025
 
 ### What went good?
 - All the US were successfully implemented as well as meetings to make us aware of everyone's work.
+- Jasmine, cypress and unitary tests implemented. 
+- Team comuniccation 
+- Realization and implementation in time of the planned features
 
 ### What went wrong?
+- Some unexpected issues with SGRAI and ASIST.
 
 
 ### How to improve?
-
+- Get a better mindset for the projects in the future.
 
 ***
+
 
