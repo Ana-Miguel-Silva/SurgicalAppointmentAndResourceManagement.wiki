@@ -209,7 +209,7 @@
 ### What went good?
 - All the US were successfully implemented as well as meetings to make us aware of everyone's work.
 - Jasmine, cypress and unitary tests implemented. 
-- Team comuniccation 
+- Team comunication 
 - Realization and implementation in time of the planned features
 
 ### What went wrong?
